@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "package_name": "com.hollowhands.game",
+      "namespace": "android_app",
+      "sha256_cert_fingerprints": [
+        "CA:A3:D7:15:2E:B6:24:C5:DE:B8:FB:73:45:90:89:81:67:A5:EC:59:74:82:15:D3:3D:3A:62:BE:D5:14:91:C1"
+      ]
+    }
+  }
+]
